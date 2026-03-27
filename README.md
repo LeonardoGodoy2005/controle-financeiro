@@ -28,18 +28,11 @@ https://controle-financeiro-two-omega.vercel.app/
 
 ---
 
-## 📸 Preview
-
-<!-- Você pode colocar um print aqui depois -->
-![preview](https://via.placeholder.com/800x400.png?text=Preview+do+Projeto)
-
----
-
 ## 📦 Como rodar o projeto
 
 ```bash
 # Clonar repositório
-git clone https://github.com/SEU-USUARIO/controle-financeiro.git
+git clone https://github.com/LeonardoGodoy2005/controle-financeiro.git
 
 # Entrar na pasta
 cd controle-financeiro
