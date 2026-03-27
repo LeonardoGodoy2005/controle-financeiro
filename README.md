@@ -1,18 +1,54 @@
-# React + Vite
+# 💰 Controle Financeiro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web para gerenciamento de receitas e despesas, com visualização de dados em tempo real.
 
-Currently, two official plugins are available:
+🔗 **Acesse o projeto:**  
+https://controle-financeiro-two-omega.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ➕ Adicionar receitas e despesas  
+- ❌ Remover transações  
+- 💾 Salvamento automático no navegador (localStorage)  
+- 📊 Visualização de gastos por categoria com gráfico  
+- 💳 Organização por categorias  
+- 📱 Interface responsiva  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# controle-finaceiro" 
-"# controle-finaceiro" 
+## 🛠️ Tecnologias utilizadas
+
+- React  
+- JavaScript  
+- Chart.js  
+- CSS (inline styles)  
+- Vercel (deploy)
+
+---
+
+## 📸 Preview
+
+<!-- Você pode colocar um print aqui depois -->
+![preview](https://via.placeholder.com/800x400.png?text=Preview+do+Projeto)
+
+---
+
+## 📦 Como rodar o projeto
+
+```bash
+# Clonar repositório
+git clone https://github.com/SEU-USUARIO/controle-financeiro.git
+
+# Entrar na pasta
+cd controle-financeiro
+
+# Instalar dependências
+npm install
+
+# Rodar projeto
+npm run dev
+
+👨‍💻 Autor
+Desenvolvido por Leonardo Godoy
